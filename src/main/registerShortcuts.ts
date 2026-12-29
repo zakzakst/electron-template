@@ -1,8 +1,8 @@
-import { BrowserWindow, globalShortcut } from "electron";
+import { BrowserWindow, globalShortcut } from 'electron';
 
 export const registerShortcuts = (mainWindow: BrowserWindow) => {
   const registered = globalShortcut.register(
-    "CommandOrControl+Shift+Space",
+    'CommandOrControl+Shift+Space',
     () => {
       if (!mainWindow) {
         createWindow();
@@ -14,6 +14,6 @@ export const registerShortcuts = (mainWindow: BrowserWindow) => {
   );
 
   if (!registered) {
-    console.error("ショートカットの登録に失敗しました");
+    console.error('ショートカットの登録に失敗しました');
   }
 };

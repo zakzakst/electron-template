@@ -1,9 +1,9 @@
-import { app, BrowserWindow, Tray, Menu, globalShortcut } from "electron";
-import path from "node:path";
-import started from "electron-squirrel-startup";
-import { ipcMainInit } from "./main/ipcs";
-import { registerShortcuts } from "./main/registerShortcuts";
-import { createApplicationMenu } from "./main/createApplicationMenu";
+import { app, BrowserWindow, Tray, Menu, globalShortcut } from 'electron';
+import path from 'node:path';
+import started from 'electron-squirrel-startup';
+import { ipcMainInit } from './main/ipcs';
+import { registerShortcuts } from './main/registerShortcuts';
+import { createApplicationMenu } from './main/createApplicationMenu';
 
 if (started) {
   app.quit();
@@ -17,7 +17,7 @@ const createWindow = (): BrowserWindow => {
     width: 800,
     height: 600,
     webPreferences: {
-      preload: path.join(__dirname, "preload.cjs"),
+      preload: path.join(__dirname, 'preload.cjs'),
       contextIsolation: true,
       nodeIntegration: false,
     },
@@ -26,14 +26,14 @@ const createWindow = (): BrowserWindow => {
     minHeight: 300,
     alwaysOnTop: false,
     show: false,
-    icon: path.join(app.getAppPath(), "public", "favicon.ico"),
+    icon: path.join(app.getAppPath(), 'public', 'favicon.ico'),
   });
 
-  mainWindow.once("ready-to-show", () => {
+  mainWindow.once('ready-to-show', () => {
     mainWindow.show();
   });
 
-  mainWindow.on("close", (event) => {
+  mainWindow.on('close', (event) => {
     if (!isQuitting) {
       event.preventDefault();
       mainWindow.hide();
@@ -52,18 +52,18 @@ const createWindow = (): BrowserWindow => {
 };
 
 const createTray = (mainWindow: BrowserWindow) => {
-  tray = new Tray(path.join(app.getAppPath(), "public", "tray.png"));
-  tray.setToolTip("Electron Learning");
+  tray = new Tray(path.join(app.getAppPath(), 'public', 'tray.png'));
+  tray.setToolTip('Electron Learning');
 
   const contextMenu = Menu.buildFromTemplate([
     {
-      label: "アプリを表示",
+      label: 'アプリを表示',
       click: () => {
         mainWindow?.show();
       },
     },
     {
-      label: "アプリを終了",
+      label: 'アプリを終了',
       click: () => {
         isQuitting = true;
         app.quit();
@@ -80,19 +80,19 @@ app.whenReady().then(() => {
   registerShortcuts(mainWindow);
   createApplicationMenu(mainWindow);
 
-  app.on("activate", () => {
+  app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) {
       createWindow();
     }
   });
 });
 
-app.on("will-quit", () => {
+app.on('will-quit', () => {
   globalShortcut.unregisterAll();
 });
 
-app.on("window-all-closed", () => {
-  if (process.platform !== "darwin") {
+app.on('window-all-closed', () => {
+  if (process.platform !== 'darwin') {
     app.quit();
   }
 });

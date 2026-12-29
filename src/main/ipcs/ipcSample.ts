@@ -1,3 +1,3 @@
 export const ipcSample = async () => {
-  return "ipc sample";
+  return 'ipc sample';
 };

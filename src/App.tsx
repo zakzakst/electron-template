@@ -1,7 +1,7 @@
-import { Routes, Route } from "react-router";
-import { DefaultLayout } from "./layouts/DefaultLayout";
-import { HomePage } from "./pages/HomePage";
-import { OtherPage } from "./pages/OtherPage";
+import { Routes, Route } from 'react-router';
+import { DefaultLayout } from './layouts/DefaultLayout';
+import { HomePage } from './pages/HomePage';
+import { OtherPage } from './pages/OtherPage';
 
 export default function App() {
   return (

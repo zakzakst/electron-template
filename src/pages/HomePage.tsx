@@ -1,5 +1,5 @@
-import { Link } from "react-router";
-import { Button } from "@/components/ui/button";
+import { Link } from 'react-router';
+import { Button } from '@/components/ui/button';
 
 export const HomePage = () => {
   const handleIpcSample = async () => {

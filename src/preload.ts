@@ -1,7 +1,7 @@
-import { contextBridge, ipcRenderer } from "electron";
+import { contextBridge, ipcRenderer } from 'electron';
 
-contextBridge.exposeInMainWorld("ipc", {
+contextBridge.exposeInMainWorld('ipc', {
   ipcSample: () => {
-    return ipcRenderer.invoke("ipc-sample");
+    return ipcRenderer.invoke('ipc-sample');
   },
 });
