@@ -1,5 +1,8 @@
 ## やりたい
 
+- electron-store使ってみる
+  - https://github.com/sindresorhus/electron-store
+
 ## 参考
 
 - https://zenn.dev/rasshii/books/learning-react-2026/viewer/21-react-router
