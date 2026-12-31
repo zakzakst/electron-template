@@ -2,6 +2,7 @@
 
 - electron-store使ってみる
   - https://github.com/sindresorhus/electron-store
+  - 設定ファイルを作成してみる（名前を登録 ⇒ storeに保存 ⇒ headerコンポーネントに表示する。とかやってみる）
 
 ## 参考
 
