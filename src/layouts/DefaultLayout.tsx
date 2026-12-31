@@ -6,7 +6,7 @@ export const DefaultLayout = () => {
   return (
     <div>
       <Header />
-      <main>
+      <main className="container mx-auto p-4">
         <Outlet />
       </main>
       <Footer />
