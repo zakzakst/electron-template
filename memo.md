@@ -1,5 +1,8 @@
 ## やりたい
 
+- よく使うレイアウト・ページのサンプル作る
+- よくあるフォームのサンプル作る
+- react-routerを詳しく勉強する（記述方法やmiddleware的な機能など）
 - electron-store使ってみる
   - https://github.com/sindresorhus/electron-store
   - 設定ファイルを作成してみる（名前を登録 ⇒ storeに保存 ⇒ headerコンポーネントに表示する。とかやってみる）

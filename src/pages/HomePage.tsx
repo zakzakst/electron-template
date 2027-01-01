@@ -13,9 +13,23 @@ export const HomePage = () => {
     <>
       <Button onClick={handleIpcSample}>IPC SAMPLE</Button>
 
-      <div>
-        <Link to="/other">OTHER</Link>
-      </div>
+      <ul>
+        <li>
+          <Link to="/other">OTHER</Link>
+        </li>
+        <li>
+          <Link to="/sample/business-app">BusinessAppPageSample</Link>
+        </li>
+        <li>
+          <Link to="/sample/login">LoginPageSample</Link>
+        </li>
+        <li>
+          <Link to="/sample/my-page">MyPageSample</Link>
+        </li>
+        <li>
+          <Link to="/sample/search">SearchPageSample</Link>
+        </li>
+      </ul>
     </>
   );
 };
