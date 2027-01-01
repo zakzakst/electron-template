@@ -1,16 +1,35 @@
-// - mainカラムスクロール
-// - asideカラム固定
-// aside左側、main右側で作る ※asideにマイページのアイコンとか
-
 import { Outlet } from 'react-router';
+import { cn } from '@/lib/utils';
+import { Header } from '@/components/Header';
 import { FloatHomeLink } from '@/components/FloatHomeLink';
+
+const TwoColumnLayoutSubNav = () => {
+  return (
+    <div className="w-60">
+      <p>サブナビゲーション</p>
+      <div className="h-[120vh]"></div>
+      <p>サブナビゲーション END</p>
+    </div>
+  );
+};
 
 export const TwoColumnLayout = () => {
   return (
     <>
-      <div>
-        <aside>左カラム</aside>
-        <main>
+      <Header />
+      <div
+        className={cn(
+          'container mx-auto px-4 grid grid-cols-1',
+          'md:grid-cols-[max-content_1fr] md:gap-4',
+        )}
+      >
+        {/* NOTE:
+        shadcnのサイトのマークアップを参考に、header-heightを（JSなどで検知する形でなく）固定値で持たせる方法で実装した
+        */}
+        <aside className={cn('h-max py-4', 'md:sticky md:top-16')}>
+          <TwoColumnLayoutSubNav />
+        </aside>
+        <main className="py-4">
           <Outlet />
         </main>
       </div>
