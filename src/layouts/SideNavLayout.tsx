@@ -8,18 +8,26 @@ import {
   SidebarContent,
   SidebarFooter,
   SidebarGroup,
+  SidebarGroupLabel,
+  SidebarGroupContent,
   SidebarHeader,
 } from '@/components/ui/sidebar';
 
 const SideNavLayoutSideNav = () => {
   return (
     <Sidebar>
-      <SidebarHeader />
+      <SidebarHeader>SidebarHeader</SidebarHeader>
       <SidebarContent>
-        <SidebarGroup />
-        <SidebarGroup />
+        <SidebarGroup>
+          <SidebarGroupLabel>SidebarGroupLabel</SidebarGroupLabel>
+          <SidebarGroupContent>SidebarGroupContent</SidebarGroupContent>
+        </SidebarGroup>
+        <SidebarGroup>
+          <SidebarGroupLabel>SidebarGroupLabel</SidebarGroupLabel>
+          <SidebarGroupContent>SidebarGroupContent</SidebarGroupContent>
+        </SidebarGroup>
       </SidebarContent>
-      <SidebarFooter />
+      <SidebarFooter>SidebarFooter</SidebarFooter>
     </Sidebar>
   );
 };
