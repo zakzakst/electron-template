@@ -25,6 +25,8 @@ export const TwoColumnLayout = () => {
       >
         {/* NOTE:
         shadcnのサイトのマークアップを参考に、header-heightを（JSなどで検知する形でなく）固定値で持たせる方法で実装した
+        よりシステマチックにするのであれば、下記のようにカスタムプロパティをhtmlやbodyタグに設定するやりかたもある
+        [--header-height:calc(var(--spacing)*14)] lg:[--header-height:calc(var(--spacing)*16)]
         */}
         <aside className={cn('h-max py-4', 'md:sticky md:top-16')}>
           <TwoColumnLayoutSubNav />
